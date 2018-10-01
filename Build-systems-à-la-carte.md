@@ -1,6 +1,6 @@
 ## Abstract
 
-Build systems are awesome, terrifying ś and unloved.
+Build systems are awesome, terrifying and unloved.
 
 They are used by every developer around the world, but are rarely the object of study.
 
